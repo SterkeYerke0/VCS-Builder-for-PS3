@@ -2,7 +2,7 @@
 
 After being disappointed in the official PS2 Classics release of *Grand Theft Auto: Vice City Stories* for years, it was time to see if we could do any better. The PS2 Classics version suffers from poor performance. Besides, it's always been stuck on SD, as this is the only resolution the PS3's emulator supports. SD won't do on a modern flat-panel display though!
 
-Therefore, I decided to look into the PSP version of Vice City Stories instead. This would allow for a higer internal render resolution by presenting it to the PS3 as a PSP Remaster. Besides, the PS3's PSP emulator might be more efficient than the PS2 emulator. However, for years the PSP game never gave more than a black screen on PS3. 
+Therefore, I decided to look into the PSP version of Vice City Stories instead. This would allow for a higher internal render resolution by presenting it to the PS3 as a PSP Remaster. Besides, the PS3's PSP emulator might be more efficient than the PS2 emulator. However, for years the PSP game never gave more than a black screen on PS3. 
 
 This turned out to be easy enough to solve. After making a few optimizations, this tool makes an improved PSP image of *Grand Theft Auto: Vice City Stories* for the PS3 (PS3 minis / PSP Remaster) from **your own copies** of the game.
 
