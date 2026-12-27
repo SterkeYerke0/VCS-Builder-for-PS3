@@ -1,6 +1,10 @@
 # VCS Builder for PS3
 
-Makes an improved PSP image of *Grand Theft Auto: Vice City Stories* for the PS3 (PS3 minis / PSP Remaster) from **your own copies** of the game.
+After being disappointed in the official PS2 Classics release of *Grand Theft Auto: Vice City Stories* for years, it was time to see if we could do any better. The PS2 Classics version suffers from poor performance. Besides, it's always been stuck on SD, as this is the only resolution the PS3's emulator supports. SD won't do on a modern flat-panel display though!
+
+Therefore, I decided to look into the PSP version of Vice City Stories instead. This would allow for a higer internal render resolution by presenting it to the PS3 as a PSP Remaster. Besides, the PS3's PSP emulator might be more efficient than the PS2 emulator. However, for years the PSP game never gave more than a black screen on PS3. 
+
+This turned out to be easy enough to solve. After making a few optimizations, this tool makes an improved PSP image of *Grand Theft Auto: Vice City Stories* for the PS3 (PS3 minis / PSP Remaster) from **your own copies** of the game.
 
 **[Download the latest version](../../releases/latest)** (Windows 10 or 11, 64-bit)
 
@@ -10,14 +14,13 @@ Makes an improved PSP image of *Grand Theft Auto: Vice City Stories* for the PS3
 
 **With only a PSP image**
 
+- A fully blown 1080p presentation at a mostly solid 30 fps
+- Controls for the DualShock 3, including camera control on the right analog stick
 - PS2 trails, optional in the DISPLAY menu
 - Sharp HUD, fonts, menus and weapon icons
-- Controls for the DualShock 3, with a page that explains them
-- Cutscene sound in sync
 - PS2 handling, draw distances, weather and engine pitch
 - Vehicle reflections as on PS2
 - Detailed vehicle models from 110 m instead of 50 m
-- Faster on the PS3: less work for its processor and graphics chip
 
 **With a PS2 image also**
 
@@ -41,12 +44,19 @@ Makes an improved PSP image of *Grand Theft Auto: Vice City Stories* for the PS3
 1. Download the zip under [Releases](../../releases/latest) and unpack it into a folder of its own.
 2. Start `VCS Builder for PS3.exe`. It is not signed, so Windows may show a warning: **More info > Run anyway**.
 3. Choose the PSP image, the PS2 image if you have it, and click **Build**.
-4. Make a package from the new image with PSP2PS3 (PS3 minis):
+4. Make a package from the new image with PSP2PS3 from Aldo's [PS3Toolset](http://ps3toolset.com/):
    - tick **Sign EBOOT.BIN** (required);
    - choose **PSP Remaster**;
    - use the `MINIS2.TXT` next to the image. The game does not start without `SDRAM_SIZE = 02800000`.
 
 More about saves, other versions of the game and the graphics modes is in [README.txt](README.txt).
+
+## Limitations
+
+- Because we're using the PS3's PSP emulator, the control scheme of the PS2 version is not entirely available. Luckily the PS3 supports use of the right analog stick on PSP games, but L2, R2, L3 and R3 are not available.
+- I'd love to add anti-aliasing and anisotropic filtering, but I haven't found a way of implementing this yet. 
+- 60 fps isn't on the cards. While I'm sure the ps3 would be capable of this with the original source code, we're still emulating PSP code. While the PS3's PSP emulator is fairly efficient, there's not enough overhead to enable 60 fps. None of the static recompilations I tried are efficient enough for this either.
+- It's probably very easy to make a fork of this for Liberty City Stores. Be my guest! However, as LCS has been decompiled for years, I'd imagine that's probably a better way of making a PS3 version for that game. 
 
 ## Source code
 
