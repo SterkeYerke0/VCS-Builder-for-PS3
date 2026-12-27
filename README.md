@@ -48,6 +48,9 @@ This turned out to be easy enough to solve. After making a few optimizations, th
    - tick **Sign EBOOT.BIN** (required);
    - choose **PSP Remaster**;
    - use the `MINIS2.TXT` next to the image. The game does not start without `SDRAM_SIZE = 02800000`.
+5. Install the .pkg on your PS3.
+6. Make sure to set PSP Remasters to fullscreen in your PS3's system settings.
+7. Enjoy!
 
 More about saves, other versions of the game and the graphics modes is in [README.txt](README.txt).
 
