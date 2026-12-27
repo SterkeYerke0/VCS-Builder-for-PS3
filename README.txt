@@ -1,4 +1,5 @@
-VCS Builder for PS3 - version 1.1
+VCS Builder for PS3 - version 1.3
+by SterkeYerke0 (https://github.com/SterkeYerke0)
 
 Makes an improved PSP image of Grand Theft Auto: Vice City Stories for the PS3,
 from your own copies of the game.
@@ -32,10 +33,11 @@ WITH ONLY A PSP IMAGE (1.08 GB)
 - Sharp HUD, fonts, menus and weapon icons
 - Controls for the DualShock 3, with a page that explains them
 - Cutscene sound in sync: the original starts it about 0.1 second late
+- The newest save is loaded at the start, also on the PS3
 - PS2 handling, draw distances, weather and engine pitch
-- Vehicle reflections as on PS2
-- Stored cars no longer disappear
+- Vehicle reflections as on PS2; stored cars no longer disappear
 - Detailed vehicle models from 110 m instead of 50 m
+- Faster on the PS3: less work for its processor and graphics chip
 
 WITH A PS2 IMAGE ALSO (up to 1.76 GB)
 - PS2 lighting, optional in the DISPLAY menu

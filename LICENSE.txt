@@ -1,16 +1,16 @@
 VCS Builder for PS3 - licence
 =============================
 
-Copyright (c) 2026 SterkeYerke0
+Copyright (c) 2026 SterkeYerke0 (https://github.com/SterkeYerke0)
 
 This work is licensed under the Creative Commons Attribution-NonCommercial-
 ShareAlike 4.0 International licence (CC BY-NC-SA 4.0).
 
 In short (the full text below is what counts):
 - You may use, share, change and fork it.
-- Credit VCS Builder for PS3, keep this file, link to where you got it if you
-  can, and say what you changed. This is enough:
-  "Based on VCS Builder for PS3, version 1.1".
+- Credit VCS Builder for PS3 by SterkeYerke0, keep this file, link to
+  where you got it if you can, and say what you changed. This is enough:
+  "Based on VCS Builder for PS3 by SterkeYerke0, version 1.3".
 - Not for money: no selling, no paid downloads, no paywalls.
 - What you make from it has to be shared under this same licence.
 
