@@ -44,7 +44,7 @@ This turned out to be easy enough to solve. After making a few optimizations, th
 1. Download the zip under [Releases](../../releases/latest) and unpack it into a folder of its own.
 2. Start `VCS Builder for PS3.exe`. It is not signed, so Windows may show a warning: **More info > Run anyway**.
 3. Choose the PSP image, the PS2 image if you have it, and click **Build**.
-4. Make a package from the new image with PSP2PS3 from Aldo's [PS3Toolset](http://ps3toolset.com/):
+4. Make a package from the new image with PSP2PS3 from Aldo's [PS3Toolset](https://consolemods.org/wiki/PS3:Aldos_Tools):
    - tick **Sign EBOOT.BIN** (required);
    - choose **PSP Remaster**;
    - use the `MINIS2.TXT` next to the image. The game does not start without `SDRAM_SIZE = 02800000`.
