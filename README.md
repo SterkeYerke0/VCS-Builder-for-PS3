@@ -58,8 +58,8 @@ More about saves, other versions of the game and the graphics modes is in [READM
 
 - Because we're using the PS3's PSP emulator, the control scheme of the PS2 version is not entirely available. Luckily the PS3 supports use of the right analog stick on PSP games, but L2, R2, L3 and R3 are not available.
 - I'd love to add anti-aliasing and anisotropic filtering, but I haven't found a way of implementing this yet. 
-- 60 fps isn't on the cards. While I'm sure the ps3 would be capable of this with the original source code, we're still emulating PSP code. While the PS3's PSP emulator is fairly efficient, there's not enough overhead to enable 60 fps. None of the static recompilations I tried are efficient enough for this either.
-- It's probably very easy to make a fork of this for Liberty City Stores. Be my guest! However, as LCS has been decompiled for years, I'd imagine that's probably a better way of making a PS3 version for that game. 
+- 60 fps isn't on the cards. While I'm sure the PS3 would be capable of this with the original source code, we're still emulating PSP code. While the PS3's PSP emulator is fairly efficient, there's not enough overhead to enable 60 fps. None of the static recompilations I tried are efficient enough for this either.
+- It's probably very easy to make a fork of this for Liberty City Stories. Be my guest! However, as LCS has been decompiled for years, I'd imagine that's probably a better way of making a PS3 version for that game. 
 
 ## Source code
 
@@ -71,6 +71,6 @@ The program itself is in [`app`](app); everything it was made with is in [`sourc
 
 ## Licence
 
-[CC BY-NC-SA 4.0](LICENSE.txt): use it, change it and share it, name VCS Builder for PS3, not for money, and under the same conditions.
+[CC BY-NC-SA 4.0](LICENSE.txt): use it, change it and share it, credit "VCS Builder for PS3 by SterkeYerke0", not for money, and under the same conditions.
 
 Unofficial fan project. Grand Theft Auto: Vice City Stories belongs to Rockstar Games and Take-Two Interactive; they and Sony have nothing to do with this.
