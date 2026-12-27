@@ -1,0 +1,47 @@
+VCS Builder for PS3 - source code, version 1.3
+
+app/        The program (Python). VCS Builder for PS3.exe runs this folder;
+            edit it and start again.
+              vcsbuild/build.py     judges the images, makes every new file
+              vcsbuild/convert.py   PS2 textures and shapes -> PSP
+              vcsbuild/delta.py     copy scripts: which piece comes from where
+              vcsbuild/gxt.py       text files, line by line
+              vcsbuild/hudpack.py   texture pack -> HUD, fonts, weapon icons
+              vcsbuild/iso.py       reading and writing images
+              vcsbuild/gui.py       the window; cli.py: without a window
+              data/recipe.bin       made by source/build.py
+              data/text.json        own text lines, and names of the PS2 lines
+              data/hud.json, audio.json, minis2.txt     edit by hand
+
+source/
+  build.py            Builds app/data/recipe.bin from the two discs:
+                        python3 build.py PSP.iso PS2.iso WORKDIR
+                      Linux or WSL, about 4 minutes, 4 GB. Afterwards it says
+                      whether everything is the same as in this release.
+                      --install puts the result into app/data.
+  requirements.txt    what it needs, with the versions of this release
+  expected.json       the checksums of this release
+  work/base           The first layer on the original program: 60 fps, controls,
+                      menu lines, trails. A listing with a script that applies it,
+                      because part of its scripts was not kept.
+  work/v32            Translates the vector code of the game into plain floating
+                      point code, which the PS3 runs faster. v32.c: routines
+                      written again by hand. routines.txt, counts.txt: which ones,
+                      and how often they run.
+  work/v33            v33.c: the code that is added to the game. HD HUD, lighting,
+                      controls, trails, graphics savings, PS2 sound, lip sync.
+                      build33.py: patches + v33.c -> EBOOT.BIN, once with and once
+                      without the parts that need the PS2 disc.
+                      pad/pad.py: the controller picture. port_tex.py: textures.
+  work/v36            PS2 world (wpack.py), collisions (colpack.py), vehicles and
+                      objects (trans.py, carpack.py, lui38.py).
+  work/menu           changes to two menu pages
+  work/recipe         mkrecipe.py: writes the result down as pieces that can be
+                      copied from the user's own discs
+  windows/make.py     makes the Windows package, .exe included
+
+The scripts name their folders /home/claude and /tmp; build.py makes a copy in
+WORKDIR and fills in the right places.
+
+Changing something: edit, run build.py, add --install, and start the program.
+--from=exe (or another step) skips what came before.
