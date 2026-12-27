@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# never put the game in this repository
+*.iso
+*.ISO
+*.cso
+*.pkg
+*.PBP
+*.PKG
+# the built Windows package belongs under Releases
+*.zip
